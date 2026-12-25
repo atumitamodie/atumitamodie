@@ -70,6 +70,6 @@ I started writing professionally in 2020, while I was still in law school. My pa
 I run two pages of my own. One of them, **Come As You Are**, began as **AnxietyBirds** when I was in law school. I started it to talk about mental health. Today, I also make videos about sexuality education in India and sexual and reproductive health and rights (SRHR).
 
 **Pages I’ve managed for clients**  
-I managed Instagram and LinkedIn for a psychiatrist. I also ran social media for a wellness retreat, a numerologist and a plant-based food brand. I planned content calendars, edited videos and used Instagram Insights to see what people kept watching. For the food brand, I also designed the logo and packaging.
+I managed Instagram and LinkedIn for a psychiatrist. I also ran social media for a wellness retreat, a numerologist and a plant-based food brand. I planned content calendars, edited videos and used Instagram Insights to see what people kept watching. 
 
 For POSH training, guest lectures or collaborations, [connect with me on LinkedIn](https://www.linkedin.com/in/atumita-modie).
